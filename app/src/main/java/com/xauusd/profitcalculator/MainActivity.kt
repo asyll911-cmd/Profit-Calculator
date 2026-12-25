@@ -55,7 +55,7 @@ class MainActivity : Activity() {
         hint = "0.00"
         inputType = InputType.TYPE_CLASS_NUMBER or InputType.TYPE_NUMBER_FLAG_DECIMAL
         setSingleLine(true)
-        isSelectAllOnFocus = true
+        setSelectAllOnFocus(true)
         setPadding(dp(12), 0, dp(12), 0)
         background = android.graphics.drawable.GradientDrawable().apply {
             setColor(Color.WHITE); cornerRadius = dp(10).toFloat()
